@@ -1,0 +1,15 @@
+# Cores y dependencias
+node_modules/
+.pnpm-store/
+.env
+
+# Foundry / Smart Contracts
+out/
+cache/
+broadcast/
+
+# Sistema y editores
+.DS_Store
+.cursor/
+.vscode/
+*.log

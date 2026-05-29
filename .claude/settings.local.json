@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(forge test *)",
+      "Bash(forge build *)",
+      "Bash(cast send *)",
+      "Bash(anvil --silent)",
+      "Bash(forge script *)",
+      "Bash(timeout 18 pnpm start)",
+      "Bash(timeout 12 pnpm start)"
+    ]
+  }
+}

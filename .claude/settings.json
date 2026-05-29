@@ -1,0 +1,30 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/block_destructive.sh",
+            "timeout": 10,
+            "statusMessage": "Validando seguridad del comando..."
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/post_edit_forge_test.sh",
+            "timeout": 60,
+            "statusMessage": "Validando Solidity con Foundry..."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+{"name":"fabric-vm-backend","version":"1.0.0","type":"module","main":"index.js","scripts":{"start":"node index.js"},"dependencies":{"dotenv":"^17.4.2","ethers":"^6.16.0","node-fetch":"^3.3.2"}}
